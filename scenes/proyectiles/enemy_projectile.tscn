@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://deue2gwev7onp"]
+
+[ext_resource type="Script" uid="uid://co3ma5pj0dihj" path="res://scripts/proyectil/enemy_projectile.gd" id="1_ye6h6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_urhuo"]
+radius = 8.0
+
+[node name="EnemyProjectile" type="Area2D" unique_id=104905511]
+collision_layer = 16
+collision_mask = 3
+script = ExtResource("1_ye6h6")
+
+[node name="Visual" type="ColorRect" parent="." unique_id=709491224]
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_filter = 2
+color = Color(0.5254902, 0.9372549, 0.6745098, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=272764156]
+shape = SubResource("CircleShape2D_urhuo")

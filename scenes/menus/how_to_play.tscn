@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://gf813pcj3d8n"]
+
+[ext_resource type="Script" uid="uid://brv052krbwdp6" path="res://scripts/iu/how_to_play.gd" id="1_p3ub0"]
+[ext_resource type="PackedScene" uid="uid://gr5acte1e8bx" path="res://scenes/menus/main_menu.tscn" id="2_uij2r"]
+
+[node name="HowToPlay" type="Control" unique_id=168475789]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p3ub0")
+main_menu_scene = ExtResource("2_uij2r")

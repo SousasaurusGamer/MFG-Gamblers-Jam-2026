@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://dm07ix5ik0i0s"]
+
+[ext_resource type="Script" uid="uid://dfw2sishisa73" path="res://scripts/upgrades/upgrade_data.gd.gd" id="1_7lk0o"]
+[ext_resource type="Texture2D" uid="uid://bjveh3n6qiw0w" path="res://assets/ui/upgrades/strength.png" id="1_ls1hx"]
+
+[resource]
+script = ExtResource("1_7lk0o")
+upgrade_id = "damage"
+upgrade_name = "STRENGTH"
+description = "+%s DAMAGE"
+icon = ExtResource("1_ls1hx")
+common_value = 5.0
+rare_value = 8.0
+epic_value = 12.0
+legendary_value = 20.0
+metadata/_custom_type_script = "uid://dfw2sishisa73"

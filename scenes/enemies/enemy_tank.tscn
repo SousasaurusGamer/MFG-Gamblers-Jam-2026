@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://c3epj4gaah25u"]
+
+[ext_resource type="Script" uid="uid://c1rcm25710e62" path="res://scripts/enemies/enemy_basic.gd" id="1_061hg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(52, 65)
+
+[node name="EnemyTank" type="CharacterBody2D" unique_id=2041552830]
+collision_layer = 4
+collision_mask = 7
+motion_mode = 1
+script = ExtResource("1_061hg")
+speed = 60.0
+attack_distance = 65.0
+max_health = 250
+attack_damage = 20
+attack_cooldown = 1.8
+knockback_force = 65.0
+stun_duration = 0.05
+
+[node name="Shadow" type="Polygon2D" parent="." unique_id=1319747351]
+scale = Vector2(1.2, 1.2)
+color = Color(0, 0, 0, 0.3764706)
+antialiased = true
+polygon = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+uv = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+
+[node name="Visual" type="ColorRect" parent="." unique_id=800643800]
+offset_left = -32.5
+offset_top = -100.0
+offset_right = 32.5
+mouse_filter = 2
+color = Color(0.5764706, 0.2, 0.91764706, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=243138967]
+position = Vector2(0, -19.5)
+shape = SubResource("RectangleShape2D_op1xx")

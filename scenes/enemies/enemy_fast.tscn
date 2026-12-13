@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://c4t0k1xfy2nha"]
+
+[ext_resource type="Script" uid="uid://c1rcm25710e62" path="res://scripts/enemies/enemy_basic.gd" id="1_ylkqe"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(24, 28)
+
+[node name="EnemyFast" type="CharacterBody2D" unique_id=2041552830]
+collision_layer = 4
+collision_mask = 7
+motion_mode = 1
+script = ExtResource("1_ylkqe")
+speed = 180.0
+attack_distance = 40.0
+max_health = 50
+attack_cooldown = 0.7
+knockback_force = 230.0
+
+[node name="Shadow" type="Polygon2D" parent="." unique_id=1319747351]
+scale = Vector2(0.8, 0.8)
+color = Color(0, 0, 0, 0.3764706)
+antialiased = true
+polygon = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+uv = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+
+[node name="Visual" type="ColorRect" parent="." unique_id=800643800]
+offset_left = -15.0
+offset_top = -50.0
+offset_right = 15.0
+mouse_filter = 2
+color = Color(0.91764706, 0.7019608, 0.03137255, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=243138967]
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_op1xx")

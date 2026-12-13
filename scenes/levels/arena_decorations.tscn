@@ -1,0 +1,2634 @@
+[gd_scene format=3]
+
+[node name="ArenaDecorations" type="Node2D"]
+
+[node name="Floor" type="Node2D" parent="."]
+position = Vector2(60, 200)
+
+[node name="Base" type="Polygon2D" parent="Floor"]
+color = Color(0.16078, 0.18039, 0.20784, 1.00000)
+polygon = PackedVector2Array(0, 0, 2440, 0, 2440, 1180, 0, 1180)
+
+[node name="Tiles" type="Node2D" parent="Floor"]
+
+[node name="Tile_01_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2, 2, 120, 2, 120, 116, 2, 116)
+
+[node name="Tile_01_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(124, 2, 242, 2, 242, 116, 124, 116)
+
+[node name="Tile_01_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(246, 2, 364, 2, 364, 116, 246, 116)
+
+[node name="Tile_01_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(368, 2, 486, 2, 486, 116, 368, 116)
+
+[node name="Tile_01_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(490, 2, 608, 2, 608, 116, 490, 116)
+
+[node name="Tile_01_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(612, 2, 730, 2, 730, 116, 612, 116)
+
+[node name="Tile_01_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(734, 2, 852, 2, 852, 116, 734, 116)
+
+[node name="Tile_01_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(856, 2, 974, 2, 974, 116, 856, 116)
+
+[node name="Tile_01_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(978, 2, 1096, 2, 1096, 116, 978, 116)
+
+[node name="Tile_01_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1100, 2, 1218, 2, 1218, 116, 1100, 116)
+
+[node name="Tile_01_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1222, 2, 1340, 2, 1340, 116, 1222, 116)
+
+[node name="Tile_01_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1344, 2, 1462, 2, 1462, 116, 1344, 116)
+
+[node name="Tile_01_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1466, 2, 1584, 2, 1584, 116, 1466, 116)
+
+[node name="Tile_01_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1588, 2, 1706, 2, 1706, 116, 1588, 116)
+
+[node name="Tile_01_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1710, 2, 1828, 2, 1828, 116, 1710, 116)
+
+[node name="Tile_01_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1832, 2, 1950, 2, 1950, 116, 1832, 116)
+
+[node name="Tile_01_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1954, 2, 2072, 2, 2072, 116, 1954, 116)
+
+[node name="Tile_01_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2076, 2, 2194, 2, 2194, 116, 2076, 116)
+
+[node name="Tile_01_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2198, 2, 2316, 2, 2316, 116, 2198, 116)
+
+[node name="Tile_01_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(2320, 2, 2438, 2, 2438, 116, 2320, 116)
+
+[node name="Tile_02_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(2, 120, 120, 120, 120, 234, 2, 234)
+
+[node name="Tile_02_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(124, 120, 242, 120, 242, 234, 124, 234)
+
+[node name="Tile_02_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(246, 120, 364, 120, 364, 234, 246, 234)
+
+[node name="Tile_02_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(368, 120, 486, 120, 486, 234, 368, 234)
+
+[node name="Tile_02_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(490, 120, 608, 120, 608, 234, 490, 234)
+
+[node name="Tile_02_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(612, 120, 730, 120, 730, 234, 612, 234)
+
+[node name="Tile_02_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(734, 120, 852, 120, 852, 234, 734, 234)
+
+[node name="Tile_02_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(856, 120, 974, 120, 974, 234, 856, 234)
+
+[node name="Tile_02_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(978, 120, 1096, 120, 1096, 234, 978, 234)
+
+[node name="Tile_02_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1100, 120, 1218, 120, 1218, 234, 1100, 234)
+
+[node name="Tile_02_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1222, 120, 1340, 120, 1340, 234, 1222, 234)
+
+[node name="Tile_02_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1344, 120, 1462, 120, 1462, 234, 1344, 234)
+
+[node name="Tile_02_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1466, 120, 1584, 120, 1584, 234, 1466, 234)
+
+[node name="Tile_02_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1588, 120, 1706, 120, 1706, 234, 1588, 234)
+
+[node name="Tile_02_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1710, 120, 1828, 120, 1828, 234, 1710, 234)
+
+[node name="Tile_02_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1832, 120, 1950, 120, 1950, 234, 1832, 234)
+
+[node name="Tile_02_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1954, 120, 2072, 120, 2072, 234, 1954, 234)
+
+[node name="Tile_02_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2076, 120, 2194, 120, 2194, 234, 2076, 234)
+
+[node name="Tile_02_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2198, 120, 2316, 120, 2316, 234, 2198, 234)
+
+[node name="Tile_02_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2320, 120, 2438, 120, 2438, 234, 2320, 234)
+
+[node name="Tile_03_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2, 238, 120, 238, 120, 352, 2, 352)
+
+[node name="Tile_03_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(124, 238, 242, 238, 242, 352, 124, 352)
+
+[node name="Tile_03_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(246, 238, 364, 238, 364, 352, 246, 352)
+
+[node name="Tile_03_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(368, 238, 486, 238, 486, 352, 368, 352)
+
+[node name="Tile_03_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(490, 238, 608, 238, 608, 352, 490, 352)
+
+[node name="Tile_03_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(612, 238, 730, 238, 730, 352, 612, 352)
+
+[node name="Tile_03_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(734, 238, 852, 238, 852, 352, 734, 352)
+
+[node name="Tile_03_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(856, 238, 974, 238, 974, 352, 856, 352)
+
+[node name="Tile_03_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(978, 238, 1096, 238, 1096, 352, 978, 352)
+
+[node name="Tile_03_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1100, 238, 1218, 238, 1218, 352, 1100, 352)
+
+[node name="Tile_03_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1222, 238, 1340, 238, 1340, 352, 1222, 352)
+
+[node name="Tile_03_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1344, 238, 1462, 238, 1462, 352, 1344, 352)
+
+[node name="Tile_03_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1466, 238, 1584, 238, 1584, 352, 1466, 352)
+
+[node name="Tile_03_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1588, 238, 1706, 238, 1706, 352, 1588, 352)
+
+[node name="Tile_03_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1710, 238, 1828, 238, 1828, 352, 1710, 352)
+
+[node name="Tile_03_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1832, 238, 1950, 238, 1950, 352, 1832, 352)
+
+[node name="Tile_03_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1954, 238, 2072, 238, 2072, 352, 1954, 352)
+
+[node name="Tile_03_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2076, 238, 2194, 238, 2194, 352, 2076, 352)
+
+[node name="Tile_03_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2198, 238, 2316, 238, 2316, 352, 2198, 352)
+
+[node name="Tile_03_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(2320, 238, 2438, 238, 2438, 352, 2320, 352)
+
+[node name="Tile_04_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(2, 356, 120, 356, 120, 470, 2, 470)
+
+[node name="Tile_04_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(124, 356, 242, 356, 242, 470, 124, 470)
+
+[node name="Tile_04_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(246, 356, 364, 356, 364, 470, 246, 470)
+
+[node name="Tile_04_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(368, 356, 486, 356, 486, 470, 368, 470)
+
+[node name="Tile_04_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(490, 356, 608, 356, 608, 470, 490, 470)
+
+[node name="Tile_04_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(612, 356, 730, 356, 730, 470, 612, 470)
+
+[node name="Tile_04_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(734, 356, 852, 356, 852, 470, 734, 470)
+
+[node name="Tile_04_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(856, 356, 974, 356, 974, 470, 856, 470)
+
+[node name="Tile_04_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(978, 356, 1096, 356, 1096, 470, 978, 470)
+
+[node name="Tile_04_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1100, 356, 1218, 356, 1218, 470, 1100, 470)
+
+[node name="Tile_04_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1222, 356, 1340, 356, 1340, 470, 1222, 470)
+
+[node name="Tile_04_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1344, 356, 1462, 356, 1462, 470, 1344, 470)
+
+[node name="Tile_04_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1466, 356, 1584, 356, 1584, 470, 1466, 470)
+
+[node name="Tile_04_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1588, 356, 1706, 356, 1706, 470, 1588, 470)
+
+[node name="Tile_04_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1710, 356, 1828, 356, 1828, 470, 1710, 470)
+
+[node name="Tile_04_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1832, 356, 1950, 356, 1950, 470, 1832, 470)
+
+[node name="Tile_04_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1954, 356, 2072, 356, 2072, 470, 1954, 470)
+
+[node name="Tile_04_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2076, 356, 2194, 356, 2194, 470, 2076, 470)
+
+[node name="Tile_04_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2198, 356, 2316, 356, 2316, 470, 2198, 470)
+
+[node name="Tile_04_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2320, 356, 2438, 356, 2438, 470, 2320, 470)
+
+[node name="Tile_05_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2, 474, 120, 474, 120, 588, 2, 588)
+
+[node name="Tile_05_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(124, 474, 242, 474, 242, 588, 124, 588)
+
+[node name="Tile_05_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(246, 474, 364, 474, 364, 588, 246, 588)
+
+[node name="Tile_05_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(368, 474, 486, 474, 486, 588, 368, 588)
+
+[node name="Tile_05_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(490, 474, 608, 474, 608, 588, 490, 588)
+
+[node name="Tile_05_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(612, 474, 730, 474, 730, 588, 612, 588)
+
+[node name="Tile_05_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(734, 474, 852, 474, 852, 588, 734, 588)
+
+[node name="Tile_05_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(856, 474, 974, 474, 974, 588, 856, 588)
+
+[node name="Tile_05_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(978, 474, 1096, 474, 1096, 588, 978, 588)
+
+[node name="Tile_05_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1100, 474, 1218, 474, 1218, 588, 1100, 588)
+
+[node name="Tile_05_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1222, 474, 1340, 474, 1340, 588, 1222, 588)
+
+[node name="Tile_05_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1344, 474, 1462, 474, 1462, 588, 1344, 588)
+
+[node name="Tile_05_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1466, 474, 1584, 474, 1584, 588, 1466, 588)
+
+[node name="Tile_05_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1588, 474, 1706, 474, 1706, 588, 1588, 588)
+
+[node name="Tile_05_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1710, 474, 1828, 474, 1828, 588, 1710, 588)
+
+[node name="Tile_05_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1832, 474, 1950, 474, 1950, 588, 1832, 588)
+
+[node name="Tile_05_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1954, 474, 2072, 474, 2072, 588, 1954, 588)
+
+[node name="Tile_05_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2076, 474, 2194, 474, 2194, 588, 2076, 588)
+
+[node name="Tile_05_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2198, 474, 2316, 474, 2316, 588, 2198, 588)
+
+[node name="Tile_05_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2320, 474, 2438, 474, 2438, 588, 2320, 588)
+
+[node name="Tile_06_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(2, 592, 120, 592, 120, 706, 2, 706)
+
+[node name="Tile_06_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(124, 592, 242, 592, 242, 706, 124, 706)
+
+[node name="Tile_06_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(246, 592, 364, 592, 364, 706, 246, 706)
+
+[node name="Tile_06_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(368, 592, 486, 592, 486, 706, 368, 706)
+
+[node name="Tile_06_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(490, 592, 608, 592, 608, 706, 490, 706)
+
+[node name="Tile_06_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(612, 592, 730, 592, 730, 706, 612, 706)
+
+[node name="Tile_06_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(734, 592, 852, 592, 852, 706, 734, 706)
+
+[node name="Tile_06_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(856, 592, 974, 592, 974, 706, 856, 706)
+
+[node name="Tile_06_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(978, 592, 1096, 592, 1096, 706, 978, 706)
+
+[node name="Tile_06_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1100, 592, 1218, 592, 1218, 706, 1100, 706)
+
+[node name="Tile_06_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1222, 592, 1340, 592, 1340, 706, 1222, 706)
+
+[node name="Tile_06_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1344, 592, 1462, 592, 1462, 706, 1344, 706)
+
+[node name="Tile_06_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1466, 592, 1584, 592, 1584, 706, 1466, 706)
+
+[node name="Tile_06_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1588, 592, 1706, 592, 1706, 706, 1588, 706)
+
+[node name="Tile_06_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1710, 592, 1828, 592, 1828, 706, 1710, 706)
+
+[node name="Tile_06_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1832, 592, 1950, 592, 1950, 706, 1832, 706)
+
+[node name="Tile_06_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1954, 592, 2072, 592, 2072, 706, 1954, 706)
+
+[node name="Tile_06_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2076, 592, 2194, 592, 2194, 706, 2076, 706)
+
+[node name="Tile_06_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2198, 592, 2316, 592, 2316, 706, 2198, 706)
+
+[node name="Tile_06_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2320, 592, 2438, 592, 2438, 706, 2320, 706)
+
+[node name="Tile_07_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2, 710, 120, 710, 120, 824, 2, 824)
+
+[node name="Tile_07_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(124, 710, 242, 710, 242, 824, 124, 824)
+
+[node name="Tile_07_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(246, 710, 364, 710, 364, 824, 246, 824)
+
+[node name="Tile_07_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(368, 710, 486, 710, 486, 824, 368, 824)
+
+[node name="Tile_07_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(490, 710, 608, 710, 608, 824, 490, 824)
+
+[node name="Tile_07_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(612, 710, 730, 710, 730, 824, 612, 824)
+
+[node name="Tile_07_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(734, 710, 852, 710, 852, 824, 734, 824)
+
+[node name="Tile_07_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(856, 710, 974, 710, 974, 824, 856, 824)
+
+[node name="Tile_07_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(978, 710, 1096, 710, 1096, 824, 978, 824)
+
+[node name="Tile_07_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1100, 710, 1218, 710, 1218, 824, 1100, 824)
+
+[node name="Tile_07_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1222, 710, 1340, 710, 1340, 824, 1222, 824)
+
+[node name="Tile_07_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1344, 710, 1462, 710, 1462, 824, 1344, 824)
+
+[node name="Tile_07_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1466, 710, 1584, 710, 1584, 824, 1466, 824)
+
+[node name="Tile_07_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1588, 710, 1706, 710, 1706, 824, 1588, 824)
+
+[node name="Tile_07_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1710, 710, 1828, 710, 1828, 824, 1710, 824)
+
+[node name="Tile_07_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1832, 710, 1950, 710, 1950, 824, 1832, 824)
+
+[node name="Tile_07_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1954, 710, 2072, 710, 2072, 824, 1954, 824)
+
+[node name="Tile_07_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2076, 710, 2194, 710, 2194, 824, 2076, 824)
+
+[node name="Tile_07_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(2198, 710, 2316, 710, 2316, 824, 2198, 824)
+
+[node name="Tile_07_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(2320, 710, 2438, 710, 2438, 824, 2320, 824)
+
+[node name="Tile_08_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2, 828, 120, 828, 120, 942, 2, 942)
+
+[node name="Tile_08_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(124, 828, 242, 828, 242, 942, 124, 942)
+
+[node name="Tile_08_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(246, 828, 364, 828, 364, 942, 246, 942)
+
+[node name="Tile_08_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(368, 828, 486, 828, 486, 942, 368, 942)
+
+[node name="Tile_08_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(490, 828, 608, 828, 608, 942, 490, 942)
+
+[node name="Tile_08_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(612, 828, 730, 828, 730, 942, 612, 942)
+
+[node name="Tile_08_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(734, 828, 852, 828, 852, 942, 734, 942)
+
+[node name="Tile_08_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(856, 828, 974, 828, 974, 942, 856, 942)
+
+[node name="Tile_08_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(978, 828, 1096, 828, 1096, 942, 978, 942)
+
+[node name="Tile_08_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1100, 828, 1218, 828, 1218, 942, 1100, 942)
+
+[node name="Tile_08_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1222, 828, 1340, 828, 1340, 942, 1222, 942)
+
+[node name="Tile_08_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(1344, 828, 1462, 828, 1462, 942, 1344, 942)
+
+[node name="Tile_08_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1466, 828, 1584, 828, 1584, 942, 1466, 942)
+
+[node name="Tile_08_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1588, 828, 1706, 828, 1706, 942, 1588, 942)
+
+[node name="Tile_08_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1710, 828, 1828, 828, 1828, 942, 1710, 942)
+
+[node name="Tile_08_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1832, 828, 1950, 828, 1950, 942, 1832, 942)
+
+[node name="Tile_08_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1954, 828, 2072, 828, 2072, 942, 1954, 942)
+
+[node name="Tile_08_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2076, 828, 2194, 828, 2194, 942, 2076, 942)
+
+[node name="Tile_08_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2198, 828, 2316, 828, 2316, 942, 2198, 942)
+
+[node name="Tile_08_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2320, 828, 2438, 828, 2438, 942, 2320, 942)
+
+[node name="Tile_09_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2, 946, 120, 946, 120, 1060, 2, 1060)
+
+[node name="Tile_09_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(124, 946, 242, 946, 242, 1060, 124, 1060)
+
+[node name="Tile_09_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(246, 946, 364, 946, 364, 1060, 246, 1060)
+
+[node name="Tile_09_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(368, 946, 486, 946, 486, 1060, 368, 1060)
+
+[node name="Tile_09_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(490, 946, 608, 946, 608, 1060, 490, 1060)
+
+[node name="Tile_09_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(612, 946, 730, 946, 730, 1060, 612, 1060)
+
+[node name="Tile_09_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(734, 946, 852, 946, 852, 1060, 734, 1060)
+
+[node name="Tile_09_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(856, 946, 974, 946, 974, 1060, 856, 1060)
+
+[node name="Tile_09_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(978, 946, 1096, 946, 1096, 1060, 978, 1060)
+
+[node name="Tile_09_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1100, 946, 1218, 946, 1218, 1060, 1100, 1060)
+
+[node name="Tile_09_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1222, 946, 1340, 946, 1340, 1060, 1222, 1060)
+
+[node name="Tile_09_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1344, 946, 1462, 946, 1462, 1060, 1344, 1060)
+
+[node name="Tile_09_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1466, 946, 1584, 946, 1584, 1060, 1466, 1060)
+
+[node name="Tile_09_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1588, 946, 1706, 946, 1706, 1060, 1588, 1060)
+
+[node name="Tile_09_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1710, 946, 1828, 946, 1828, 1060, 1710, 1060)
+
+[node name="Tile_09_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1832, 946, 1950, 946, 1950, 1060, 1832, 1060)
+
+[node name="Tile_09_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1954, 946, 2072, 946, 2072, 1060, 1954, 1060)
+
+[node name="Tile_09_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(2076, 946, 2194, 946, 2194, 1060, 2076, 1060)
+
+[node name="Tile_09_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2198, 946, 2316, 946, 2316, 1060, 2198, 1060)
+
+[node name="Tile_09_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(2320, 946, 2438, 946, 2438, 1060, 2320, 1060)
+
+[node name="Tile_10_01" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2, 1064, 120, 1064, 120, 1178, 2, 1178)
+
+[node name="Tile_10_02" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(124, 1064, 242, 1064, 242, 1178, 124, 1178)
+
+[node name="Tile_10_03" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(246, 1064, 364, 1064, 364, 1178, 246, 1178)
+
+[node name="Tile_10_04" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(368, 1064, 486, 1064, 486, 1178, 368, 1178)
+
+[node name="Tile_10_05" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(490, 1064, 608, 1064, 608, 1178, 490, 1178)
+
+[node name="Tile_10_06" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(612, 1064, 730, 1064, 730, 1178, 612, 1178)
+
+[node name="Tile_10_07" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21176, 0.24314, 0.27451, 1.00000)
+polygon = PackedVector2Array(734, 1064, 852, 1064, 852, 1178, 734, 1178)
+
+[node name="Tile_10_08" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(856, 1064, 974, 1064, 974, 1178, 856, 1178)
+
+[node name="Tile_10_09" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(978, 1064, 1096, 1064, 1096, 1178, 978, 1178)
+
+[node name="Tile_10_10" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(1100, 1064, 1218, 1064, 1218, 1178, 1100, 1178)
+
+[node name="Tile_10_11" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1222, 1064, 1340, 1064, 1340, 1178, 1222, 1178)
+
+[node name="Tile_10_12" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.20784, 0.23922, 0.27059, 1.00000)
+polygon = PackedVector2Array(1344, 1064, 1462, 1064, 1462, 1178, 1344, 1178)
+
+[node name="Tile_10_13" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1466, 1064, 1584, 1064, 1584, 1178, 1466, 1178)
+
+[node name="Tile_10_14" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(1588, 1064, 1706, 1064, 1706, 1178, 1588, 1178)
+
+[node name="Tile_10_15" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1710, 1064, 1828, 1064, 1828, 1178, 1710, 1178)
+
+[node name="Tile_10_16" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(1832, 1064, 1950, 1064, 1950, 1178, 1832, 1178)
+
+[node name="Tile_10_17" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22745, 0.25882, 0.29020, 1.00000)
+polygon = PackedVector2Array(1954, 1064, 2072, 1064, 2072, 1178, 1954, 1178)
+
+[node name="Tile_10_18" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21569, 0.24706, 0.27843, 1.00000)
+polygon = PackedVector2Array(2076, 1064, 2194, 1064, 2194, 1178, 2076, 1178)
+
+[node name="Tile_10_19" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.21961, 0.25098, 0.28235, 1.00000)
+polygon = PackedVector2Array(2198, 1064, 2316, 1064, 2316, 1178, 2198, 1178)
+
+[node name="Tile_10_20" type="Polygon2D" parent="Floor/Tiles"]
+color = Color(0.22353, 0.25490, 0.28627, 1.00000)
+polygon = PackedVector2Array(2320, 1064, 2438, 1064, 2438, 1178, 2320, 1178)
+
+[node name="FloorMarkings" type="Node2D" parent="Floor"]
+
+[node name="Top" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.33725, 0.38039, 0.41569, 1.00000)
+polygon = PackedVector2Array(22, 22, 2418, 22, 2418, 29, 22, 29)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.33725, 0.38039, 0.41569, 1.00000)
+polygon = PackedVector2Array(22, 1151, 2418, 1151, 2418, 1158, 22, 1158)
+
+[node name="Left" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.33725, 0.38039, 0.41569, 1.00000)
+polygon = PackedVector2Array(22, 29, 29, 29, 29, 1151, 22, 1151)
+
+[node name="Right" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.33725, 0.38039, 0.41569, 1.00000)
+polygon = PackedVector2Array(2411, 29, 2418, 29, 2418, 1151, 2411, 1151)
+
+[node name="North" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.14510, 0.16863, 0.19216, 1.00000)
+polygon = PackedVector2Array(47, 48, 2393, 48, 2393, 50, 47, 50)
+
+[node name="South" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.14510, 0.16863, 0.19216, 1.00000)
+polygon = PackedVector2Array(47, 1130, 2393, 1130, 2393, 1132, 47, 1132)
+
+[node name="West" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.14510, 0.16863, 0.19216, 1.00000)
+polygon = PackedVector2Array(47, 50, 49, 50, 49, 1130, 47, 1130)
+
+[node name="East" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.14510, 0.16863, 0.19216, 1.00000)
+polygon = PackedVector2Array(2391, 50, 2393, 50, 2393, 1130, 2391, 1130)
+
+[node name="LoadingCorner1" type="Line2D" parent="Floor/FloorMarkings"]
+points = PackedVector2Array(920, 380, 865, 380, 865, 435)
+width = 5
+default_color = Color(0.39608, 0.44314, 0.47843, 1.00000)
+antialiased = true
+
+[node name="LoadingCorner2" type="Line2D" parent="Floor/FloorMarkings"]
+points = PackedVector2Array(1520, 380, 1575, 380, 1575, 435)
+width = 5
+default_color = Color(0.39608, 0.44314, 0.47843, 1.00000)
+antialiased = true
+
+[node name="LoadingCorner3" type="Line2D" parent="Floor/FloorMarkings"]
+points = PackedVector2Array(920, 800, 865, 800, 865, 745)
+width = 5
+default_color = Color(0.39608, 0.44314, 0.47843, 1.00000)
+antialiased = true
+
+[node name="LoadingCorner4" type="Line2D" parent="Floor/FloorMarkings"]
+points = PackedVector2Array(1520, 800, 1575, 800, 1575, 745)
+width = 5
+default_color = Color(0.39608, 0.44314, 0.47843, 1.00000)
+antialiased = true
+
+[node name="LaneDash01" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(380, 589, 442, 589, 442, 592, 380, 592)
+
+[node name="LaneDash02" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(520, 589, 582, 589, 582, 592, 520, 592)
+
+[node name="LaneDash03" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(660, 589, 722, 589, 722, 592, 660, 592)
+
+[node name="LaneDash04" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(800, 589, 862, 589, 862, 592, 800, 592)
+
+[node name="LaneDash05" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(940, 589, 1002, 589, 1002, 592, 940, 592)
+
+[node name="LaneDash06" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1080, 589, 1142, 589, 1142, 592, 1080, 592)
+
+[node name="LaneDash07" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1220, 589, 1282, 589, 1282, 592, 1220, 592)
+
+[node name="LaneDash08" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1360, 589, 1422, 589, 1422, 592, 1360, 592)
+
+[node name="LaneDash09" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1500, 589, 1562, 589, 1562, 592, 1500, 592)
+
+[node name="LaneDash10" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1640, 589, 1702, 589, 1702, 592, 1640, 592)
+
+[node name="LaneDash11" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1780, 589, 1842, 589, 1842, 592, 1780, 592)
+
+[node name="LaneDash12" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(1920, 589, 1982, 589, 1982, 592, 1920, 592)
+
+[node name="LaneDash13" type="Polygon2D" parent="Floor/FloorMarkings"]
+color = Color(0.29412, 0.33333, 0.36863, 1.00000)
+polygon = PackedVector2Array(2060, 589, 2122, 589, 2122, 592, 2060, 592)
+
+[node name="Wear" type="Node2D" parent="Floor"]
+
+[node name="Crack01" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(381, 229, 394, 238, 406, 233, 423, 249, 435, 253)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch01" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(406, 233, 410, 217, 421, 212)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack02" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1035, 590, 1048, 599, 1060, 594, 1077, 610, 1089, 614)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch02" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1060, 594, 1064, 578, 1075, 573)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack03" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(403, 386, 416, 395, 428, 390, 445, 406, 457, 410)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch03" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(428, 390, 432, 374, 443, 369)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack04" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(969, 1039, 982, 1048, 994, 1043, 1011, 1059, 1023, 1063)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch04" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(994, 1043, 998, 1027, 1009, 1022)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack05" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(935, 866, 948, 875, 960, 870, 977, 886, 989, 890)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch05" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(960, 870, 964, 854, 975, 849)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack06" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(167, 170, 180, 179, 192, 174, 209, 190, 221, 194)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch06" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(192, 174, 196, 158, 207, 153)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack07" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1202, 521, 1215, 530, 1227, 525, 1244, 541, 1256, 545)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch07" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1227, 525, 1231, 509, 1242, 504)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack08" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1925, 355, 1938, 364, 1950, 359, 1967, 375, 1979, 379)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch08" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1950, 359, 1954, 343, 1965, 338)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack09" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(347, 147, 360, 156, 372, 151, 389, 167, 401, 171)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch09" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(372, 151, 376, 135, 387, 130)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack10" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(821, 388, 834, 397, 846, 392, 863, 408, 875, 412)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch10" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(846, 392, 850, 376, 861, 371)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack11" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1610, 643, 1623, 652, 1635, 647, 1652, 663, 1664, 667)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch11" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1635, 647, 1639, 631, 1650, 626)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack12" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(638, 194, 651, 203, 663, 198, 680, 214, 692, 218)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch12" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(663, 198, 667, 182, 678, 177)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack13" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1583, 241, 1596, 250, 1608, 245, 1625, 261, 1637, 265)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch13" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1608, 245, 1612, 229, 1623, 224)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack14" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1944, 438, 1957, 447, 1969, 442, 1986, 458, 1998, 462)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch14" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1969, 442, 1973, 426, 1984, 421)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack15" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(2237, 698, 2250, 707, 2262, 702, 2279, 718, 2291, 722)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch15" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(2262, 702, 2266, 686, 2277, 681)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack16" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(674, 704, 687, 713, 699, 708, 716, 724, 728, 728)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch16" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(699, 708, 703, 692, 714, 687)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack17" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(243, 1045, 256, 1054, 268, 1049, 285, 1065, 297, 1069)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch17" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(268, 1049, 272, 1033, 283, 1028)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack18" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(173, 586, 186, 595, 198, 590, 215, 606, 227, 610)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch18" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(198, 590, 202, 574, 213, 569)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack19" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1564, 817, 1577, 826, 1589, 821, 1606, 837, 1618, 841)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch19" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1589, 821, 1593, 805, 1604, 800)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Crack20" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1377, 134, 1390, 143, 1402, 138, 1419, 154, 1431, 158)
+width = 2
+default_color = Color(0.17255, 0.20000, 0.22745, 1.00000)
+antialiased = true
+
+[node name="Branch20" type="Line2D" parent="Floor/Wear"]
+points = PackedVector2Array(1402, 138, 1406, 122, 1417, 117)
+width = 1.5
+default_color = Color(0.18824, 0.21569, 0.24314, 1.00000)
+antialiased = true
+
+[node name="Scuff01" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(152, 682, 180, 682, 180, 684, 152, 684)
+
+[node name="Scuff02" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(371, 563, 381, 563, 381, 565, 371, 565)
+
+[node name="Scuff03" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1339, 396, 1351, 396, 1351, 398, 1339, 398)
+
+[node name="Scuff04" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(361, 147, 383, 147, 383, 149, 361, 149)
+
+[node name="Scuff05" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(2301, 446, 2310, 446, 2310, 448, 2301, 448)
+
+[node name="Scuff06" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(595, 882, 613, 882, 613, 884, 595, 884)
+
+[node name="Scuff07" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1506, 156, 1529, 156, 1529, 158, 1506, 158)
+
+[node name="Scuff08" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(383, 962, 404, 962, 404, 964, 383, 964)
+
+[node name="Scuff09" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(188, 954, 211, 954, 211, 956, 188, 956)
+
+[node name="Scuff10" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(124, 709, 144, 709, 144, 711, 124, 711)
+
+[node name="Scuff11" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1618, 666, 1626, 666, 1626, 668, 1618, 668)
+
+[node name="Scuff12" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(360, 152, 370, 152, 370, 154, 360, 154)
+
+[node name="Scuff13" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(538, 1087, 554, 1087, 554, 1089, 538, 1089)
+
+[node name="Scuff14" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1769, 815, 1787, 815, 1787, 817, 1769, 817)
+
+[node name="Scuff15" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1656, 1026, 1682, 1026, 1682, 1028, 1656, 1028)
+
+[node name="Scuff16" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1939, 521, 1961, 521, 1961, 523, 1939, 523)
+
+[node name="Scuff17" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(2281, 155, 2305, 155, 2305, 157, 2281, 157)
+
+[node name="Scuff18" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(2172, 100, 2189, 100, 2189, 102, 2172, 102)
+
+[node name="Scuff19" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(424, 562, 432, 562, 432, 564, 424, 564)
+
+[node name="Scuff20" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1007, 1050, 1018, 1050, 1018, 1052, 1007, 1052)
+
+[node name="Scuff21" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(2101, 868, 2128, 868, 2128, 870, 2101, 870)
+
+[node name="Scuff22" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(2056, 331, 2064, 331, 2064, 333, 2056, 333)
+
+[node name="Scuff23" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1572, 378, 1584, 378, 1584, 380, 1572, 380)
+
+[node name="Scuff24" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(894, 600, 907, 600, 907, 602, 894, 602)
+
+[node name="Scuff25" type="Polygon2D" parent="Floor/Wear"]
+color = Color(0.27059, 0.30196, 0.32941, 1.00000)
+polygon = PackedVector2Array(1467, 745, 1489, 745, 1489, 747, 1467, 747)
+
+[node name="Props" type="Node2D" parent="Floor"]
+
+[node name="Crate01" type="Node2D" parent="Floor/Props"]
+position = Vector2(78, 80)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 57, 7, 57, 59, 5, 59)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 52, 0, 52, 52, 0, 52)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 48, 4, 48, 48, 4, 48)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(15, 4, 17, 4, 17, 48, 15, 48)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(26, 4, 28, 4, 28, 48, 26, 48)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(37, 4, 39, 4, 39, 48, 37, 48)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate01"]
+points = PackedVector2Array(7, 7, 45, 45)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate01"]
+points = PackedVector2Array(45, 7, 7, 45)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(45, 5, 48, 5, 48, 8, 45, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 45, 8, 45, 8, 48, 5, 48)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate01"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(45, 45, 48, 45, 48, 48, 45, 48)
+
+[node name="Crate02" type="Node2D" parent="Floor/Props"]
+position = Vector2(138, 84)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 47, 7, 47, 49, 5, 49)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 42, 0, 42, 42, 0, 42)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 38, 4, 38, 38, 4, 38)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(12.5, 4, 14.5, 4, 14.5, 38, 12.5, 38)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(21, 4, 23, 4, 23, 38, 21, 38)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(29.5, 4, 31.5, 4, 31.5, 38, 29.5, 38)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate02"]
+points = PackedVector2Array(7, 7, 35, 35)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate02"]
+points = PackedVector2Array(35, 7, 7, 35)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(35, 5, 38, 5, 38, 8, 35, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 35, 8, 35, 8, 38, 5, 38)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate02"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(35, 35, 38, 35, 38, 38, 35, 38)
+
+[node name="Crate03" type="Node2D" parent="Floor/Props"]
+position = Vector2(2190, 85)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 57, 7, 57, 59, 5, 59)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 52, 0, 52, 52, 0, 52)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 48, 4, 48, 48, 4, 48)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(15, 4, 17, 4, 17, 48, 15, 48)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(26, 4, 28, 4, 28, 48, 26, 48)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(37, 4, 39, 4, 39, 48, 37, 48)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate03"]
+points = PackedVector2Array(7, 7, 45, 45)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate03"]
+points = PackedVector2Array(45, 7, 7, 45)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(45, 5, 48, 5, 48, 8, 45, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 45, 8, 45, 8, 48, 5, 48)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate03"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(45, 45, 48, 45, 48, 48, 45, 48)
+
+[node name="Crate04" type="Node2D" parent="Floor/Props"]
+position = Vector2(2250, 85)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 50, 7, 50, 52, 5, 52)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 45, 0, 45, 45, 0, 45)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 41, 4, 41, 41, 4, 41)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(13.25, 4, 15.25, 4, 15.25, 41, 13.25, 41)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(22.5, 4, 24.5, 4, 24.5, 41, 22.5, 41)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(31.75, 4, 33.75, 4, 33.75, 41, 31.75, 41)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate04"]
+points = PackedVector2Array(7, 7, 38, 38)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate04"]
+points = PackedVector2Array(38, 7, 7, 38)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(38, 5, 41, 5, 41, 8, 38, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 38, 8, 38, 8, 41, 5, 41)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate04"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(38, 38, 41, 38, 41, 41, 38, 41)
+
+[node name="Crate05" type="Node2D" parent="Floor/Props"]
+position = Vector2(82, 1030)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 53, 7, 53, 55, 5, 55)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 48, 0, 48, 48, 0, 48)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 44, 4, 44, 44, 4, 44)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(14, 4, 16, 4, 16, 44, 14, 44)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(24, 4, 26, 4, 26, 44, 24, 44)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(34, 4, 36, 4, 36, 44, 34, 44)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate05"]
+points = PackedVector2Array(7, 7, 41, 41)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate05"]
+points = PackedVector2Array(41, 7, 7, 41)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(41, 5, 44, 5, 44, 8, 41, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 41, 8, 41, 8, 44, 5, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate05"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(41, 41, 44, 41, 44, 44, 41, 44)
+
+[node name="Crate06" type="Node2D" parent="Floor/Props"]
+position = Vector2(140, 1043)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 44, 7, 44, 46, 5, 46)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 39, 0, 39, 39, 0, 39)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 35, 4, 35, 35, 4, 35)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(11.75, 4, 13.75, 4, 13.75, 35, 11.75, 35)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(19.5, 4, 21.5, 4, 21.5, 35, 19.5, 35)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(27.25, 4, 29.25, 4, 29.25, 35, 27.25, 35)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate06"]
+points = PackedVector2Array(7, 7, 32, 32)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate06"]
+points = PackedVector2Array(32, 7, 7, 32)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(32, 5, 35, 5, 35, 8, 32, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 32, 8, 32, 8, 35, 5, 35)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate06"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(32, 32, 35, 32, 35, 35, 32, 35)
+
+[node name="Crate07" type="Node2D" parent="Floor/Props"]
+position = Vector2(2210, 1030)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 53, 7, 53, 55, 5, 55)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 48, 0, 48, 48, 0, 48)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 44, 4, 44, 44, 4, 44)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(14, 4, 16, 4, 16, 44, 14, 44)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(24, 4, 26, 4, 26, 44, 24, 44)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(34, 4, 36, 4, 36, 44, 34, 44)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate07"]
+points = PackedVector2Array(7, 7, 41, 41)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate07"]
+points = PackedVector2Array(41, 7, 7, 41)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(41, 5, 44, 5, 44, 8, 41, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 41, 8, 41, 8, 44, 5, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate07"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(41, 41, 44, 41, 44, 44, 41, 44)
+
+[node name="Crate08" type="Node2D" parent="Floor/Props"]
+position = Vector2(2270, 1035)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(5, 7, 46, 7, 46, 48, 5, 48)
+
+[node name="Outer" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.27843, 0.23529, 0.19608, 1.00000)
+polygon = PackedVector2Array(0, 0, 41, 0, 41, 41, 0, 41)
+
+[node name="Wood" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.47059, 0.38824, 0.29804, 1.00000)
+polygon = PackedVector2Array(4, 4, 37, 4, 37, 37, 4, 37)
+
+[node name="Slat1" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(12.25, 4, 14.25, 4, 14.25, 37, 12.25, 37)
+
+[node name="Slat2" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(20.5, 4, 22.5, 4, 22.5, 37, 20.5, 37)
+
+[node name="Slat3" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.38824, 0.31765, 0.24314, 1.00000)
+polygon = PackedVector2Array(28.75, 4, 30.75, 4, 30.75, 37, 28.75, 37)
+
+[node name="BraceA" type="Line2D" parent="Floor/Props/Crate08"]
+points = PackedVector2Array(7, 7, 34, 34)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="BraceB" type="Line2D" parent="Floor/Props/Crate08"]
+points = PackedVector2Array(34, 7, 7, 34)
+width = 5
+default_color = Color(0.30980, 0.25882, 0.20784, 1.00000)
+antialiased = true
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 5, 8, 5, 8, 8, 5, 8)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(34, 5, 37, 5, 37, 8, 34, 8)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(5, 34, 8, 34, 8, 37, 5, 37)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Crate08"]
+color = Color(0.66667, 0.63137, 0.54902, 1.00000)
+polygon = PackedVector2Array(34, 34, 37, 34, 37, 37, 34, 37)
+
+[node name="Barrel01" type="Node2D" parent="Floor/Props"]
+position = Vector2(203, 72)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel01"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel02" type="Node2D" parent="Floor/Props"]
+position = Vector2(250, 75)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel02"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel03" type="Node2D" parent="Floor/Props"]
+position = Vector2(2130, 85)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel03"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel04" type="Node2D" parent="Floor/Props"]
+position = Vector2(2285, 153)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel04"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel05" type="Node2D" parent="Floor/Props"]
+position = Vector2(73, 970)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel05"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel06" type="Node2D" parent="Floor/Props"]
+position = Vector2(208, 1034)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel06"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel07" type="Node2D" parent="Floor/Props"]
+position = Vector2(2154, 1042)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel07"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Barrel08" type="Node2D" parent="Floor/Props"]
+position = Vector2(2320, 990)
+
+[node name="Shadow" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.12549, 0.14902, 0.17647, 0.60000)
+polygon = PackedVector2Array(48, 32, 46.776, 37.871, 43.225, 43.168, 37.695, 47.371, 30.725, 50.07, 23, 51, 15.275, 50.07, 8.305, 47.371, 2.775, 43.168, -0.776, 37.871, -2, 32, -0.776, 26.129, 2.775, 20.832, 8.305, 16.629, 15.275, 13.93, 23, 13, 30.725, 13.93, 37.695, 16.629, 43.225, 20.832, 46.776, 26.129)
+
+[node name="Body" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.44314, 0.28235, 0.23922, 1.00000)
+polygon = PackedVector2Array(0, 14, 40, 14, 40, 36, 0, 36)
+
+[node name="Bottom" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.34118, 0.23529, 0.21176, 1.00000)
+polygon = PackedVector2Array(40, 36, 39.021, 39.09, 36.18, 41.878, 31.756, 44.09, 26.18, 45.511, 20, 46, 13.82, 45.511, 8.244, 44.09, 3.82, 41.878, 0.979, 39.09, 0, 36, 0.979, 32.91, 3.82, 30.122, 8.244, 27.91, 13.82, 26.489, 20, 26, 26.18, 26.489, 31.756, 27.91, 36.18, 30.122, 39.021, 32.91)
+
+[node name="Band" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.23529, 0.25490, 0.27843, 1.00000)
+polygon = PackedVector2Array(0, 25, 40, 25, 40, 30, 0, 30)
+
+[node name="Rim" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.20392, 0.21961, 0.23922, 1.00000)
+polygon = PackedVector2Array(41, 14, 39.972, 18.017, 36.989, 21.641, 32.343, 24.517, 26.489, 26.364, 20, 27, 13.511, 26.364, 7.657, 24.517, 3.011, 21.641, 0.028, 18.017, -1, 14, 0.028, 9.983, 3.011, 6.359, 7.657, 3.483, 13.511, 1.636, 20, 1, 26.489, 1.636, 32.343, 3.483, 36.989, 6.359, 39.972, 9.983)
+
+[node name="Top" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.64706, 0.41961, 0.32549, 1.00000)
+polygon = PackedVector2Array(37, 13, 36.168, 15.781, 33.753, 18.29, 29.992, 20.281, 25.253, 21.56, 20, 22, 14.747, 21.56, 10.008, 20.281, 6.247, 18.29, 3.832, 15.781, 3, 13, 3.832, 10.219, 6.247, 7.71, 10.008, 5.719, 14.747, 4.44, 20, 4, 25.253, 4.44, 29.992, 5.719, 33.753, 7.71, 36.168, 10.219)
+
+[node name="Lid" type="Polygon2D" parent="Floor/Props/Barrel08"]
+color = Color(0.45098, 0.31373, 0.27843, 1.00000)
+polygon = PackedVector2Array(28, 12, 27.755, 12.927, 27.045, 13.763, 25.939, 14.427, 24.545, 14.853, 23, 15, 21.455, 14.853, 20.061, 14.427, 18.955, 13.763, 18.245, 12.927, 18, 12, 18.245, 11.073, 18.955, 10.237, 20.061, 9.573, 21.455, 9.147, 23, 9, 24.545, 9.147, 25.939, 9.573, 27.045, 10.237, 27.755, 11.073)
+
+[node name="Grate01" type="Node2D" parent="Floor/Props"]
+position = Vector2(540, 77)
+
+[node name="Frame" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.35294, 0.39216, 0.42745, 1.00000)
+polygon = PackedVector2Array(0, 0, 110, 0, 110, 46, 0, 46)
+
+[node name="Well" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.13333, 0.15686, 0.18039, 1.00000)
+polygon = PackedVector2Array(4, 4, 106, 4, 106, 42, 4, 42)
+
+[node name="Bar01" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(8, 7, 12, 7, 12, 39, 8, 39)
+
+[node name="Bar02" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(16, 7, 20, 7, 20, 39, 16, 39)
+
+[node name="Bar03" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(24, 7, 28, 7, 28, 39, 24, 39)
+
+[node name="Bar04" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(32, 7, 36, 7, 36, 39, 32, 39)
+
+[node name="Bar05" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(40, 7, 44, 7, 44, 39, 40, 39)
+
+[node name="Bar06" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(48, 7, 52, 7, 52, 39, 48, 39)
+
+[node name="Bar07" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(56, 7, 60, 7, 60, 39, 56, 39)
+
+[node name="Bar08" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(64, 7, 68, 7, 68, 39, 64, 39)
+
+[node name="Bar09" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(72, 7, 76, 7, 76, 39, 72, 39)
+
+[node name="Bar10" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(80, 7, 84, 7, 84, 39, 80, 39)
+
+[node name="Bar11" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(88, 7, 92, 7, 92, 39, 88, 39)
+
+[node name="Bar12" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(96, 7, 100, 7, 100, 39, 96, 39)
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 2, 6, 2, 6, 6, 2, 6)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 2, 108, 2, 108, 6, 104, 6)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 40, 6, 40, 6, 44, 2, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Grate01"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 40, 108, 40, 108, 44, 104, 44)
+
+[node name="Grate02" type="Node2D" parent="Floor/Props"]
+position = Vector2(1785, 77)
+
+[node name="Frame" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.35294, 0.39216, 0.42745, 1.00000)
+polygon = PackedVector2Array(0, 0, 110, 0, 110, 46, 0, 46)
+
+[node name="Well" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.13333, 0.15686, 0.18039, 1.00000)
+polygon = PackedVector2Array(4, 4, 106, 4, 106, 42, 4, 42)
+
+[node name="Bar01" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(8, 7, 12, 7, 12, 39, 8, 39)
+
+[node name="Bar02" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(16, 7, 20, 7, 20, 39, 16, 39)
+
+[node name="Bar03" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(24, 7, 28, 7, 28, 39, 24, 39)
+
+[node name="Bar04" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(32, 7, 36, 7, 36, 39, 32, 39)
+
+[node name="Bar05" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(40, 7, 44, 7, 44, 39, 40, 39)
+
+[node name="Bar06" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(48, 7, 52, 7, 52, 39, 48, 39)
+
+[node name="Bar07" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(56, 7, 60, 7, 60, 39, 56, 39)
+
+[node name="Bar08" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(64, 7, 68, 7, 68, 39, 64, 39)
+
+[node name="Bar09" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(72, 7, 76, 7, 76, 39, 72, 39)
+
+[node name="Bar10" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(80, 7, 84, 7, 84, 39, 80, 39)
+
+[node name="Bar11" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(88, 7, 92, 7, 92, 39, 88, 39)
+
+[node name="Bar12" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(96, 7, 100, 7, 100, 39, 96, 39)
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 2, 6, 2, 6, 6, 2, 6)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 2, 108, 2, 108, 6, 104, 6)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 40, 6, 40, 6, 44, 2, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Grate02"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 40, 108, 40, 108, 44, 104, 44)
+
+[node name="Grate03" type="Node2D" parent="Floor/Props"]
+position = Vector2(540, 1055)
+
+[node name="Frame" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.35294, 0.39216, 0.42745, 1.00000)
+polygon = PackedVector2Array(0, 0, 110, 0, 110, 46, 0, 46)
+
+[node name="Well" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.13333, 0.15686, 0.18039, 1.00000)
+polygon = PackedVector2Array(4, 4, 106, 4, 106, 42, 4, 42)
+
+[node name="Bar01" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(8, 7, 12, 7, 12, 39, 8, 39)
+
+[node name="Bar02" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(16, 7, 20, 7, 20, 39, 16, 39)
+
+[node name="Bar03" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(24, 7, 28, 7, 28, 39, 24, 39)
+
+[node name="Bar04" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(32, 7, 36, 7, 36, 39, 32, 39)
+
+[node name="Bar05" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(40, 7, 44, 7, 44, 39, 40, 39)
+
+[node name="Bar06" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(48, 7, 52, 7, 52, 39, 48, 39)
+
+[node name="Bar07" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(56, 7, 60, 7, 60, 39, 56, 39)
+
+[node name="Bar08" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(64, 7, 68, 7, 68, 39, 64, 39)
+
+[node name="Bar09" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(72, 7, 76, 7, 76, 39, 72, 39)
+
+[node name="Bar10" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(80, 7, 84, 7, 84, 39, 80, 39)
+
+[node name="Bar11" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(88, 7, 92, 7, 92, 39, 88, 39)
+
+[node name="Bar12" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(96, 7, 100, 7, 100, 39, 96, 39)
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 2, 6, 2, 6, 6, 2, 6)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 2, 108, 2, 108, 6, 104, 6)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 40, 6, 40, 6, 44, 2, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Grate03"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 40, 108, 40, 108, 44, 104, 44)
+
+[node name="Grate04" type="Node2D" parent="Floor/Props"]
+position = Vector2(1785, 1055)
+
+[node name="Frame" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.35294, 0.39216, 0.42745, 1.00000)
+polygon = PackedVector2Array(0, 0, 110, 0, 110, 46, 0, 46)
+
+[node name="Well" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.13333, 0.15686, 0.18039, 1.00000)
+polygon = PackedVector2Array(4, 4, 106, 4, 106, 42, 4, 42)
+
+[node name="Bar01" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(8, 7, 12, 7, 12, 39, 8, 39)
+
+[node name="Bar02" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(16, 7, 20, 7, 20, 39, 16, 39)
+
+[node name="Bar03" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(24, 7, 28, 7, 28, 39, 24, 39)
+
+[node name="Bar04" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(32, 7, 36, 7, 36, 39, 32, 39)
+
+[node name="Bar05" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(40, 7, 44, 7, 44, 39, 40, 39)
+
+[node name="Bar06" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(48, 7, 52, 7, 52, 39, 48, 39)
+
+[node name="Bar07" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(56, 7, 60, 7, 60, 39, 56, 39)
+
+[node name="Bar08" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(64, 7, 68, 7, 68, 39, 64, 39)
+
+[node name="Bar09" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(72, 7, 76, 7, 76, 39, 72, 39)
+
+[node name="Bar10" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(80, 7, 84, 7, 84, 39, 80, 39)
+
+[node name="Bar11" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(88, 7, 92, 7, 92, 39, 88, 39)
+
+[node name="Bar12" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.29412, 0.33725, 0.37255, 1.00000)
+polygon = PackedVector2Array(96, 7, 100, 7, 100, 39, 96, 39)
+
+[node name="Bolt0" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 2, 6, 2, 6, 6, 2, 6)
+
+[node name="Bolt1" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 2, 108, 2, 108, 6, 104, 6)
+
+[node name="Bolt2" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(2, 40, 6, 40, 6, 44, 2, 44)
+
+[node name="Bolt3" type="Polygon2D" parent="Floor/Props/Grate04"]
+color = Color(0.47843, 0.51373, 0.53725, 1.00000)
+polygon = PackedVector2Array(104, 40, 108, 40, 108, 44, 104, 44)
+
+[node name="Hazard01" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(370, 34)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard01"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard02" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(810, 34)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard02"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard03" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(1510, 34)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard03"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard04" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(1950, 34)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard04"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard05" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(370, 1113)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard05"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard06" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(810, 1113)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard06"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard07" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(1510, 1113)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard07"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="Hazard08" type="Node2D" parent="Floor/FloorMarkings"]
+position = Vector2(1950, 1113)
+
+[node name="Base" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.58824, 0.50588, 0.24314, 1.00000)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 16, 0, 16)
+
+[node name="Stripe1" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(0, 16, 10, 0, 19, 0, 9, 16)
+
+[node name="Stripe2" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(20, 16, 30, 0, 39, 0, 29, 16)
+
+[node name="Stripe3" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(40, 16, 50, 0, 59, 0, 49, 16)
+
+[node name="Stripe4" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(60, 16, 70, 0, 79, 0, 69, 16)
+
+[node name="Stripe5" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(80, 16, 90, 0, 99, 0, 89, 16)
+
+[node name="Stripe6" type="Polygon2D" parent="Floor/FloorMarkings/Hazard08"]
+color = Color(0.18824, 0.20392, 0.22745, 1.00000)
+polygon = PackedVector2Array(100, 16, 110, 0, 119, 0, 109, 16)
+
+[node name="NorthwestPipe" type="Node2D" parent="Floor/Props"]
+position = Vector2(310, 85)
+
+[node name="Shadow" type="Line2D" parent="Floor/Props/NorthwestPipe"]
+points = PackedVector2Array(3, 5, 103, 5, 103, 50, 188, 50)
+width = 21
+default_color = Color(0.12549, 0.14902, 0.17647, 1.00000)
+antialiased = true
+
+[node name="Metal" type="Line2D" parent="Floor/Props/NorthwestPipe"]
+points = PackedVector2Array(0, 0, 100, 0, 100, 45, 185, 45)
+width = 16
+default_color = Color(0.40784, 0.45098, 0.48627, 1.00000)
+antialiased = true
+
+[node name="Highlight" type="Line2D" parent="Floor/Props/NorthwestPipe"]
+points = PackedVector2Array(0, -4, 100, -4, 100, 41, 185, 41)
+width = 3
+default_color = Color(0.53333, 0.57255, 0.60392, 1.00000)
+antialiased = true
+
+[node name="Clamp0" type="Polygon2D" parent="Floor/Props/NorthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(20, -11, 28, -11, 28, 11, 20, 11)
+
+[node name="Clamp1" type="Polygon2D" parent="Floor/Props/NorthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(72, -11, 80, -11, 80, 11, 72, 11)
+
+[node name="Clamp2" type="Polygon2D" parent="Floor/Props/NorthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(146, 34, 154, 34, 154, 56, 146, 56)
+
+[node name="NortheastPipe" type="Node2D" parent="Floor/Props"]
+position = Vector2(2130, 155)
+
+[node name="Shadow" type="Line2D" parent="Floor/Props/NortheastPipe"]
+points = PackedVector2Array(3, 5, -97, 5, -97, 50, -182, 50)
+width = 21
+default_color = Color(0.12549, 0.14902, 0.17647, 1.00000)
+antialiased = true
+
+[node name="Metal" type="Line2D" parent="Floor/Props/NortheastPipe"]
+points = PackedVector2Array(0, 0, -100, 0, -100, 45, -185, 45)
+width = 16
+default_color = Color(0.40784, 0.45098, 0.48627, 1.00000)
+antialiased = true
+
+[node name="Highlight" type="Line2D" parent="Floor/Props/NortheastPipe"]
+points = PackedVector2Array(0, -4, -100, -4, -100, 41, -185, 41)
+width = 3
+default_color = Color(0.53333, 0.57255, 0.60392, 1.00000)
+antialiased = true
+
+[node name="Clamp0" type="Polygon2D" parent="Floor/Props/NortheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-28, -11, -20, -11, -20, 11, -28, 11)
+
+[node name="Clamp1" type="Polygon2D" parent="Floor/Props/NortheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-80, -11, -72, -11, -72, 11, -80, 11)
+
+[node name="Clamp2" type="Polygon2D" parent="Floor/Props/NortheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-154, 34, -146, 34, -146, 56, -154, 56)
+
+[node name="SouthwestPipe" type="Node2D" parent="Floor/Props"]
+position = Vector2(310, 1050)
+
+[node name="Shadow" type="Line2D" parent="Floor/Props/SouthwestPipe"]
+points = PackedVector2Array(3, 5, 103, 5, 103, 50, 188, 50)
+width = 21
+default_color = Color(0.12549, 0.14902, 0.17647, 1.00000)
+antialiased = true
+
+[node name="Metal" type="Line2D" parent="Floor/Props/SouthwestPipe"]
+points = PackedVector2Array(0, 0, 100, 0, 100, 45, 185, 45)
+width = 16
+default_color = Color(0.40784, 0.45098, 0.48627, 1.00000)
+antialiased = true
+
+[node name="Highlight" type="Line2D" parent="Floor/Props/SouthwestPipe"]
+points = PackedVector2Array(0, -4, 100, -4, 100, 41, 185, 41)
+width = 3
+default_color = Color(0.53333, 0.57255, 0.60392, 1.00000)
+antialiased = true
+
+[node name="Clamp0" type="Polygon2D" parent="Floor/Props/SouthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(20, -11, 28, -11, 28, 11, 20, 11)
+
+[node name="Clamp1" type="Polygon2D" parent="Floor/Props/SouthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(72, -11, 80, -11, 80, 11, 72, 11)
+
+[node name="Clamp2" type="Polygon2D" parent="Floor/Props/SouthwestPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(146, 34, 154, 34, 154, 56, 146, 56)
+
+[node name="SoutheastPipe" type="Node2D" parent="Floor/Props"]
+position = Vector2(2130, 1020)
+
+[node name="Shadow" type="Line2D" parent="Floor/Props/SoutheastPipe"]
+points = PackedVector2Array(3, 5, -97, 5, -97, 50, -182, 50)
+width = 21
+default_color = Color(0.12549, 0.14902, 0.17647, 1.00000)
+antialiased = true
+
+[node name="Metal" type="Line2D" parent="Floor/Props/SoutheastPipe"]
+points = PackedVector2Array(0, 0, -100, 0, -100, 45, -185, 45)
+width = 16
+default_color = Color(0.40784, 0.45098, 0.48627, 1.00000)
+antialiased = true
+
+[node name="Highlight" type="Line2D" parent="Floor/Props/SoutheastPipe"]
+points = PackedVector2Array(0, -4, -100, -4, -100, 41, -185, 41)
+width = 3
+default_color = Color(0.53333, 0.57255, 0.60392, 1.00000)
+antialiased = true
+
+[node name="Clamp0" type="Polygon2D" parent="Floor/Props/SoutheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-28, -11, -20, -11, -20, 11, -28, 11)
+
+[node name="Clamp1" type="Polygon2D" parent="Floor/Props/SoutheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-80, -11, -72, -11, -72, 11, -80, 11)
+
+[node name="Clamp2" type="Polygon2D" parent="Floor/Props/SoutheastPipe"]
+color = Color(0.25490, 0.29020, 0.32157, 1.00000)
+polygon = PackedVector2Array(-154, 34, -146, 34, -146, 56, -154, 56)

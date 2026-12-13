@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://gr5acte1e8bx"]
+
+[ext_resource type="Script" uid="uid://bsk5rwq6hnnva" path="res://scripts/iu/main_menu.gd" id="1_xqga4"]
+[ext_resource type="AudioStream" uid="uid://mv6wfefgo5sa" path="res://assets/music/menu.mp3" id="2_ovrgc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vn8vg"]
+bg_color = Color(0.14117648, 0.14901961, 0.18039216, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+expand_margin_left = 12.0
+expand_margin_top = 12.0
+expand_margin_right = 12.0
+expand_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ovrgc"]
+bg_color = Color(0.6313726, 0.38431373, 0.02745098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+expand_margin_left = 12.0
+expand_margin_top = 12.0
+expand_margin_right = 12.0
+expand_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xqga4"]
+bg_color = Color(0.91764706, 0.7019608, 0.03137255, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+expand_margin_left = 12.0
+expand_margin_top = 12.0
+expand_margin_right = 12.0
+expand_margin_bottom = 12.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bivr"]
+bg_color = Color(0.14117648, 0.14901961, 0.18039216, 1)
+draw_center = false
+
+[node name="MainMenu" type="Control" unique_id=367941470]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xqga4")
+how_to_play_scene_path = "uid://gf813pcj3d8n"
+settings_scene_path = "uid://4tts61dxblnc"
+
+[node name="Background" type="ColorRect" parent="." unique_id=1505567910]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.0627451, 0.06666667, 0.08627451, 1)
+
+[node name="Title" type="Label" parent="." unique_id=115132886]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 60.0
+offset_right = 680.0
+offset_bottom = 240.0
+theme_override_colors/font_color = Color(0.98039216, 0.8, 0.08235294, 1)
+theme_override_font_sizes/font_size = 80
+text = "BEYOND ELEVEN
+"
+
+[node name="Buttons" type="VBoxContainer" parent="." unique_id=1074498398]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 200.0
+offset_right = 530.0
+offset_bottom = 710.0
+theme_override_constants/separation = 26
+
+[node name="PlayButton" type="Button" parent="Buttons" unique_id=1020653431]
+custom_minimum_size = Vector2(450, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vn8vg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovrgc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xqga4")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bivr")
+text = "PLAY"
+
+[node name="RecordLabel" type="Label" parent="Buttons" unique_id=391238955]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98039216, 0.8, 0.08235294, 1)
+theme_override_font_sizes/font_size = 20
+text = "PERSONAL BEST: 0 WAVES"
+horizontal_alignment = 1
+
+[node name="HowToPlayButton" type="Button" parent="Buttons" unique_id=1405069527]
+custom_minimum_size = Vector2(450, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vn8vg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovrgc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xqga4")
+text = "HOW TO PLAY"
+
+[node name="SettingsButton" type="Button" parent="Buttons" unique_id=1132984647]
+custom_minimum_size = Vector2(450, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vn8vg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovrgc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xqga4")
+text = "SETTINGS"
+
+[node name="ExitButton" type="Button" parent="Buttons" unique_id=2125835091]
+custom_minimum_size = Vector2(450, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_vn8vg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovrgc")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xqga4")
+text = "EXIT"
+
+[node name="Character" type="Node2D" parent="." unique_id=1856708278]
+position = Vector2(950, 600)
+
+[node name="Visual" type="ColorRect" parent="Character" unique_id=877645922]
+offset_left = -90.0
+offset_top = -350.0
+offset_right = 90.0
+color = Color(0.23137255, 0.50980395, 0.9647059, 1)
+
+[node name="Credits" type="Label" parent="." unique_id=1499033922]
+layout_mode = 0
+offset_left = 730.0
+offset_top = 670.0
+offset_right = 1230.0
+offset_bottom = 700.0
+theme_override_colors/font_color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+theme_override_font_sizes/font_size = 32
+text = "MFG GAMBLER'S JAM 2026"
+
+[node name="MenuMusic" type="AudioStreamPlayer" parent="." unique_id=643254578]
+stream = ExtResource("2_ovrgc")
+volume_db = -12.0
+autoplay = true
+
+[node name="Fade" type="ColorRect" parent="." unique_id=409920603]
+visible = false
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 1)

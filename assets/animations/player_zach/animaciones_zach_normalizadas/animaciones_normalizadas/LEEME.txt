@@ -1,0 +1,8 @@
+ZACH - Animaciones normalizadas
+66 fotogramas PNG RGBA (11 animaciones x 6).
+Cada fotograma: 512 x 512, altura de pie aproximada 300 px, linea de suelo y=420.
+Importar los PNG individuales en SpriteFrames, sin recortar nuevamente.
+idle y walk: loop. jump, shoot, death, attack: sin loop.
+El salto no tiene desplazamiento vertical incorporado: el codigo del jugador controla la altura.
+Las dos imagenes cinematic se conservan originales.
+Las hojas de ataque originales tienen menor resolucion y se ampliaron sin inventar detalles.

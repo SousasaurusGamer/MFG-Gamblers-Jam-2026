@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://cw8a4ntgppkcb"]
+
+[ext_resource type="Texture2D" uid="uid://crve108m4bvxm" path="res://assets/ui/upgrades/health.png" id="1_htv5b"]
+[ext_resource type="Script" uid="uid://dfw2sishisa73" path="res://scripts/upgrades/upgrade_data.gd.gd" id="1_i7h3a"]
+
+[resource]
+script = ExtResource("1_i7h3a")
+upgrade_id = "health"
+upgrade_name = "HEALTH"
+description = "+%s HEALTH "
+icon = ExtResource("1_htv5b")
+common_value = 1.0
+rare_value = 2.0
+epic_value = 3.0
+legendary_value = 4.0
+metadata/_custom_type_script = "uid://dfw2sishisa73"

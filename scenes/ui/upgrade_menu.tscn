@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://bgr3u84cwjla4"]
+
+[ext_resource type="Script" uid="uid://doh3j6af4y1jf" path="res://scripts/iu/upgrade_menu.gd" id="1_211cs"]
+[ext_resource type="Script" uid="uid://dfw2sishisa73" path="res://scripts/upgrades/upgrade_data.gd.gd" id="2_on7o7"]
+[ext_resource type="Resource" uid="uid://cw8a4ntgppkcb" path="res://resources/upgrades/max_health.tres" id="3_ykgnc"]
+[ext_resource type="Resource" uid="uid://dm07ix5ik0i0s" path="res://resources/upgrades/strength.tres" id="4_em1ef"]
+[ext_resource type="Resource" uid="uid://c7dlje1ql1f3v" path="res://resources/upgrades/movement_speed.tres" id="5_plxom"]
+[ext_resource type="Resource" uid="uid://fka5c75qqwkh" path="res://resources/upgrades/attack_speed.tres" id="6_fpfux"]
+[ext_resource type="Resource" uid="uid://bi6lywulagt8r" path="res://resources/upgrades/attack_range.tres" id="7_wlhug"]
+[ext_resource type="Resource" uid="uid://dmcjir01ahjg7" path="res://resources/upgrades/overdrive.tres" id="8_xigjm"]
+
+[node name="UpgradeMenu" type="CanvasLayer" unique_id=1678547249]
+process_mode = 3
+layer = 2
+script = ExtResource("1_211cs")
+upgrades = Array[ExtResource("2_on7o7")]([ExtResource("3_ykgnc"), ExtResource("4_em1ef"), ExtResource("5_plxom"), ExtResource("6_fpfux"), ExtResource("7_wlhug"), ExtResource("8_xigjm")])
+
+[node name="Panel" type="PanelContainer" parent="." unique_id=845774448]
+offset_left = 190.0
+offset_top = 180.0
+offset_right = 1090.0
+offset_bottom = 540.0
+
+[node name="Options" type="VBoxContainer" parent="Panel" unique_id=174349311]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Title" type="Label" parent="Panel/Options" unique_id=716020585]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "CHOOSE YOUR UPGRADE"
+horizontal_alignment = 1
+
+[node name="Cards" type="HBoxContainer" parent="Panel/Options" unique_id=612119882]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="Card1" type="Button" parent="Panel/Options/Cards" unique_id=1704775238]
+custom_minimum_size = Vector2(260, 230)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+toggle_mode = true
+
+[node name="Card2" type="Button" parent="Panel/Options/Cards" unique_id=848974650]
+custom_minimum_size = Vector2(260, 230)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+toggle_mode = true
+
+[node name="Card3" type="Button" parent="Panel/Options/Cards" unique_id=539119198]
+custom_minimum_size = Vector2(260, 230)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+toggle_mode = true
+
+[node name="ConfirmButton" type="Button" parent="Panel/Options" unique_id=998969361]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "CONFIRM UPGRADE"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://fka5c75qqwkh"]
+
+[ext_resource type="Texture2D" uid="uid://h0po6hw85cqq" path="res://assets/ui/upgrades/attack_speed.png" id="1_77usb"]
+[ext_resource type="Script" uid="uid://dfw2sishisa73" path="res://scripts/upgrades/upgrade_data.gd.gd" id="1_fvrom"]
+
+[resource]
+script = ExtResource("1_fvrom")
+upgrade_id = "attack_speed"
+upgrade_name = "ATTACK SPEED"
+description = "-%s%% COOLDOWN"
+icon = ExtResource("1_77usb")
+common_value = 5.0
+rare_value = 10.0
+epic_value = 15.0
+legendary_value = 25.0
+metadata/_custom_type_script = "uid://dfw2sishisa73"
