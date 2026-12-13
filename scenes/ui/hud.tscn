@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://dcorn323aj7c8"]
+
+[ext_resource type="Script" uid="uid://dmbnkcksj57g4" path="res://scripts/iu/hud.gd" id="1_0mwgc"]
+[ext_resource type="Script" uid="uid://h2p368xoae" path="res://scripts/iu/boss_hud.gd" id="2_hqnrr"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1560253414]
+script = ExtResource("1_0mwgc")
+
+[node name="HealthSegments" type="HBoxContainer" parent="." unique_id=1960404477]
+offset_left = 30.0
+offset_top = 15.0
+offset_right = 380.0
+offset_bottom = 45.0
+
+[node name="HealthLabel" type="Label" parent="." unique_id=2110584278]
+offset_left = 30.0
+offset_top = 50.0
+offset_right = 380.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 24
+text = "HP: 100/100"
+
+[node name="WeaponLabel" type="Label" parent="." unique_id=801354879]
+offset_left = 30.0
+offset_top = 90.0
+offset_right = 380.0
+offset_bottom = 120.0
+theme_override_font_sizes/font_size = 24
+text = "WEAPON LEVEL: 1"
+
+[node name="WaveLabel" type="Label" parent="." unique_id=698621498]
+offset_left = 440.0
+offset_top = 20.0
+offset_right = 840.0
+offset_bottom = 65.0
+theme_override_font_sizes/font_size = 36
+text = "WAVE 1/5"
+
+[node name="EnemiesLabel" type="Label" parent="." unique_id=1530406633]
+offset_left = 440.0
+offset_top = 70.0
+offset_right = 840.0
+offset_bottom = 100.0
+theme_override_font_sizes/font_size = 24
+text = "ENEMIES LEFT: 3"
+
+[node name="ComboLabel" type="Label" parent="." unique_id=959050165]
+offset_left = 900.0
+offset_top = 15.0
+offset_right = 1250.0
+offset_bottom = 55.0
+theme_override_font_sizes/font_size = 32
+text = "COMBO X0"
+
+[node name="CrankedBar" type="ProgressBar" parent="." unique_id=627233526]
+offset_left = 900.0
+offset_top = 65.0
+offset_right = 1250.0
+offset_bottom = 92.0
+
+[node name="CrankedLabel" type="Label" parent="." unique_id=1883445119]
+offset_left = 900.0
+offset_top = 95.0
+offset_right = 1250.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 24
+text = "CRANKED: 0/11"
+
+[node name="AmmoLabel" type="Label" parent="." unique_id=622474351]
+offset_left = 30.0
+offset_top = 115.0
+offset_right = 380.0
+offset_bottom = 145.0
+theme_override_colors/font_color = Color(0.7529412, 0.5176471, 0.9882353, 1)
+theme_override_font_sizes/font_size = 22
+text = "AMMO: 60 / 60"
+
+[node name="BossHUD" type="Control" parent="." unique_id=1365662427]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 240.0
+offset_top = 670.0
+offset_right = 1040.0
+offset_bottom = 720.0
+mouse_filter = 2
+script = ExtResource("2_hqnrr")
+
+[node name="BossName" type="Label" parent="BossHUD" unique_id=281971816]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 24.0
+text = "FINAL BOSS"
+horizontal_alignment = 1
+
+[node name="BossPhase" type="Label" parent="BossHUD" unique_id=2098632220]
+layout_mode = 0
+offset_left = 400.0
+offset_right = 800.0
+offset_bottom = 25.0
+text = "PHASE 1"
+horizontal_alignment = 1
+
+[node name="BossHealthBar" type="ProgressBar" parent="BossHUD" unique_id=572486971]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 800.0
+offset_bottom = 49.0
+max_value = 1500.0
+value = 1500.0
+show_percentage = false
+
+[node name="BossHealthLabel" type="Label" parent="BossHUD" unique_id=584926447]
+layout_mode = 0
+offset_top = 25.0
+offset_right = 800.0
+offset_bottom = 49.0
+text = "1500 / 1500 HP"
+horizontal_alignment = 1

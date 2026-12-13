@@ -1,0 +1,162 @@
+[gd_scene format=3 uid="uid://euky7iphlh53"]
+
+[ext_resource type="PackedScene" uid="uid://dcorn323aj7c8" path="res://scenes/ui/hud.tscn" id="1_3hoh6"]
+[ext_resource type="Script" uid="uid://b6c2pwx65ddjr" path="res://scripts/systems/endless_wave_manager.gd" id="2_4lu0g"]
+[ext_resource type="PackedScene" uid="uid://6o4mrumvepdb" path="res://scenes/enemies/enemy_basic.tscn" id="3_iwa2r"]
+[ext_resource type="PackedScene" uid="uid://c4t0k1xfy2nha" path="res://scenes/enemies/enemy_fast.tscn" id="4_pjki4"]
+[ext_resource type="PackedScene" uid="uid://c3epj4gaah25u" path="res://scenes/enemies/enemy_tank.tscn" id="5_8y6d4"]
+[ext_resource type="PackedScene" uid="uid://b3iaq5tl1adrf" path="res://scenes/enemies/enemy_ranged.tscn" id="6_peec7"]
+[ext_resource type="PackedScene" uid="uid://cpmvi8nyy2a5j" path="res://scenes/bosses/final_boss.tscn" id="7_8nr4o"]
+[ext_resource type="PackedScene" uid="uid://bgr3u84cwjla4" path="res://scenes/ui/upgrade_menu.tscn" id="8_78kfg"]
+[ext_resource type="Script" uid="uid://dss2hlids26q" path="res://scripts/iu/weapon_upgrade_menu.gd" id="9_5agv1"]
+[ext_resource type="PackedScene" uid="uid://co221jdoay2df" path="res://scenes/player/player.tscn" id="10_82gbq"]
+[ext_resource type="PackedScene" uid="uid://jiucaehsjwxt" path="res://scenes/upgrades/reward_chest.tscn" id="11_imp81"]
+[ext_resource type="PackedScene" uid="uid://o2gtuill6hpa" path="res://scenes/menus/pause_menu.tscn" id="12_s660v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(2480, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmatr"]
+size = Vector2(2480, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j85h6"]
+size = Vector2(20, 1180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i88o1"]
+size = Vector2(20, 1180)
+
+[node name="EndlessArena" type="Node2D" unique_id=994374265]
+y_sort_enabled = true
+
+[node name="HUD" parent="." unique_id=1560253414 instance=ExtResource("1_3hoh6")]
+
+[node name="Background" type="ColorRect" parent="." unique_id=2145417804]
+z_index = -2
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 2560.0
+offset_bottom = 1440.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.14509805, 0.16078432, 0.2, 1)
+
+[node name="Floor" type="ColorRect" parent="." unique_id=1868415846]
+z_index = -1
+offset_left = 60.0
+offset_top = 200.0
+offset_right = 2500.0
+offset_bottom = 1380.0
+mouse_filter = 2
+color = Color(0.3137255, 0.3372549, 0.3764706, 1)
+
+[node name="Wall" type="StaticBody2D" parent="." unique_id=1134645123]
+collision_mask = 6
+
+[node name="TopWall" type="CollisionShape2D" parent="Wall" unique_id=1152838598]
+position = Vector2(1280, 190)
+shape = SubResource("RectangleShape2D_op1xx")
+
+[node name="BottomWall" type="CollisionShape2D" parent="Wall" unique_id=1011915970]
+position = Vector2(1280, 1390)
+shape = SubResource("RectangleShape2D_kmatr")
+
+[node name="LeftWall" type="CollisionShape2D" parent="Wall" unique_id=1523287983]
+position = Vector2(50, 790)
+shape = SubResource("RectangleShape2D_j85h6")
+
+[node name="RightWall" type="CollisionShape2D" parent="Wall" unique_id=377838407]
+position = Vector2(2510, 790)
+shape = SubResource("RectangleShape2D_i88o1")
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1932744740]
+
+[node name="Spawn1" type="Marker2D" parent="SpawnPoints" unique_id=1482871520]
+position = Vector2(120, 260)
+
+[node name="Spawn2" type="Marker2D" parent="SpawnPoints" unique_id=1753774661]
+position = Vector2(166, 1293)
+
+[node name="Spawn3" type="Marker2D" parent="SpawnPoints" unique_id=1893365915]
+position = Vector2(890, 281)
+
+[node name="Spawn4" type="Marker2D" parent="SpawnPoints" unique_id=1050089197]
+position = Vector2(120, 600)
+
+[node name="Spawn5" type="Marker2D" parent="SpawnPoints" unique_id=253606406]
+position = Vector2(148, 934)
+
+[node name="Spawn6" type="Marker2D" parent="SpawnPoints" unique_id=1464824480]
+position = Vector2(2330, 974)
+
+[node name="Spawn7" type="Marker2D" parent="SpawnPoints" unique_id=1532219941]
+position = Vector2(2317, 600)
+
+[node name="Spawn8" type="Marker2D" parent="SpawnPoints" unique_id=714447894]
+position = Vector2(2345, 1290)
+
+[node name="Spawn9" type="Marker2D" parent="SpawnPoints" unique_id=814120143]
+position = Vector2(1895, 1314)
+
+[node name="Spawn10" type="Marker2D" parent="SpawnPoints" unique_id=2073398708]
+position = Vector2(1558, 1314)
+
+[node name="Spawn11" type="Marker2D" parent="SpawnPoints" unique_id=124358487]
+position = Vector2(1040, 1307)
+
+[node name="Spawn12" type="Marker2D" parent="SpawnPoints" unique_id=148553253]
+position = Vector2(607, 1287)
+
+[node name="Spawn13" type="Marker2D" parent="SpawnPoints" unique_id=346404781]
+position = Vector2(2301, 281)
+
+[node name="Spawn14" type="Marker2D" parent="SpawnPoints" unique_id=1505346528]
+position = Vector2(501, 278)
+
+[node name="Spawn15" type="Marker2D" parent="SpawnPoints" unique_id=1998033275]
+position = Vector2(1825, 281)
+
+[node name="Spawn16" type="Marker2D" parent="SpawnPoints" unique_id=210361134]
+position = Vector2(1402, 279)
+
+[node name="WaveManager" type="Node" parent="." unique_id=803749455]
+script = ExtResource("2_4lu0g")
+enemy_scene = ExtResource("3_iwa2r")
+fast_enemy_scene = ExtResource("4_pjki4")
+tank_enemy_scene = ExtResource("5_8y6d4")
+ranged_enemy_scene = ExtResource("6_peec7")
+boss_scene = ExtResource("7_8nr4o")
+
+[node name="UpgradeMenu" parent="." unique_id=1678547249 instance=ExtResource("8_78kfg")]
+visible = false
+
+[node name="WeaponUpgradeMenu" type="CanvasLayer" parent="." unique_id=1593940076]
+layer = 3
+script = ExtResource("9_5agv1")
+
+[node name="Character" type="Node2D" parent="." unique_id=841530320]
+y_sort_enabled = true
+
+[node name="Player" parent="Character" unique_id=760522482 instance=ExtResource("10_82gbq")]
+position = Vector2(1280, 790)
+
+[node name="Camera2D" type="Camera2D" parent="Character/Player" unique_id=981861296]
+zoom = Vector2(0.8, 0.8)
+limit_left = 0
+limit_top = 0
+limit_right = 2560
+limit_bottom = 1440
+position_smoothing_enabled = true
+
+[node name="Enemies" type="Node2D" parent="Character" unique_id=826331483]
+y_sort_enabled = true
+
+[node name="RewardChest" parent="Character" unique_id=1113995055 instance=ExtResource("11_imp81")]
+position = Vector2(1280, 720)
+
+[node name="Projectiles" type="Node2D" parent="." unique_id=809515402]
+z_index = 1
+
+[node name="PauseMenu" parent="." unique_id=1523370796 instance=ExtResource("12_s660v")]
+visible = false

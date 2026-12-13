@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://cmh7dbwt5obbl"]
+
+[ext_resource type="PackedScene" uid="uid://co221jdoay2df" path="res://scenes/player/player.tscn" id="1_1qjuf"]
+[ext_resource type="PackedScene" uid="uid://dcorn323aj7c8" path="res://scenes/ui/hud.tscn" id="1_aj7ud"]
+[ext_resource type="Script" uid="uid://byxeytw388q31" path="res://scripts/systems/wave_manager.gd" id="2_5tue2"]
+[ext_resource type="PackedScene" uid="uid://6o4mrumvepdb" path="res://scenes/enemies/enemy_basic.tscn" id="2_8trdl"]
+[ext_resource type="PackedScene" uid="uid://o2gtuill6hpa" path="res://scenes/menus/pause_menu.tscn" id="2_xgbxb"]
+[ext_resource type="PackedScene" uid="uid://b3iaq5tl1adrf" path="res://scenes/enemies/enemy_ranged.tscn" id="3_ii07k"]
+[ext_resource type="PackedScene" uid="uid://bgr3u84cwjla4" path="res://scenes/ui/upgrade_menu.tscn" id="4_asdgj"]
+[ext_resource type="PackedScene" uid="uid://c4t0k1xfy2nha" path="res://scenes/enemies/enemy_fast.tscn" id="4_u52cf"]
+[ext_resource type="PackedScene" uid="uid://c3epj4gaah25u" path="res://scenes/enemies/enemy_tank.tscn" id="5_ii07k"]
+[ext_resource type="PackedScene" uid="uid://cpmvi8nyy2a5j" path="res://scenes/bosses/final_boss.tscn" id="7_2ml6w"]
+[ext_resource type="PackedScene" uid="uid://jiucaehsjwxt" path="res://scenes/upgrades/reward_chest.tscn" id="9_6w4xk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(1200, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmatr"]
+size = Vector2(1200, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j85h6"]
+size = Vector2(25, 520)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i88o1"]
+size = Vector2(20, 519)
+
+[node name="Arena" type="Node2D" unique_id=994374265]
+y_sort_enabled = true
+
+[node name="HUD" parent="." unique_id=1560253414 instance=ExtResource("1_aj7ud")]
+
+[node name="PauseMenu" parent="." unique_id=1523370796 instance=ExtResource("2_xgbxb")]
+visible = false
+
+[node name="UpgradeMenu" parent="." unique_id=1678547249 instance=ExtResource("4_asdgj")]
+visible = false
+
+[node name="Background" type="ColorRect" parent="." unique_id=2145417804]
+z_index = -2
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.14509805, 0.16078432, 0.2, 1)
+
+[node name="Floor" type="ColorRect" parent="." unique_id=1868415846]
+z_index = -1
+offset_left = 60.0
+offset_top = 200.0
+offset_right = 1220.0
+offset_bottom = 660.0
+mouse_filter = 2
+color = Color(0.3137255, 0.3372549, 0.3764706, 1)
+
+[node name="Wall" type="StaticBody2D" parent="." unique_id=1134645123]
+collision_mask = 6
+
+[node name="TopWall" type="CollisionShape2D" parent="Wall" unique_id=1152838598]
+position = Vector2(640, 190)
+shape = SubResource("RectangleShape2D_op1xx")
+
+[node name="BottomWall" type="CollisionShape2D" parent="Wall" unique_id=1011915970]
+position = Vector2(640, 670)
+shape = SubResource("RectangleShape2D_kmatr")
+
+[node name="LeftWall" type="CollisionShape2D" parent="Wall" unique_id=1523287983]
+position = Vector2(49, 431)
+shape = SubResource("RectangleShape2D_j85h6")
+
+[node name="RightWall" type="CollisionShape2D" parent="Wall" unique_id=377838407]
+position = Vector2(1230, 430)
+shape = SubResource("RectangleShape2D_i88o1")
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1932744740]
+
+[node name="Spawn1" type="Marker2D" parent="SpawnPoints" unique_id=1482871520]
+position = Vector2(120, 260)
+
+[node name="Spawn2" type="Marker2D" parent="SpawnPoints" unique_id=1753774661]
+position = Vector2(640, 260)
+
+[node name="Spawn3" type="Marker2D" parent="SpawnPoints" unique_id=1893365915]
+position = Vector2(1160, 260)
+
+[node name="Spawn4" type="Marker2D" parent="SpawnPoints" unique_id=1050089197]
+position = Vector2(120, 600)
+
+[node name="Spawn5" type="Marker2D" parent="SpawnPoints" unique_id=253606406]
+position = Vector2(640, 600)
+
+[node name="Spawn6" type="Marker2D" parent="SpawnPoints" unique_id=1464824480]
+position = Vector2(1160, 600)
+
+[node name="WaveManager" type="Node" parent="." unique_id=803749455]
+script = ExtResource("2_5tue2")
+enemy_scene = ExtResource("2_8trdl")
+fast_enemy_scene = ExtResource("4_u52cf")
+tank_enemy_scene = ExtResource("5_ii07k")
+ranged_enemy_scene = ExtResource("3_ii07k")
+boss_scene = ExtResource("7_2ml6w")
+
+[node name="Character" type="Node2D" parent="." unique_id=841530320]
+y_sort_enabled = true
+
+[node name="Player" parent="Character" unique_id=760522482 instance=ExtResource("1_1qjuf")]
+position = Vector2(640, 430)
+
+[node name="Enemies" type="Node2D" parent="Character" unique_id=826331483]
+y_sort_enabled = true
+
+[node name="RewardChest" parent="Character" unique_id=1113995055 instance=ExtResource("9_6w4xk")]
+position = Vector2(640, 430)
+
+[node name="Projectiles" type="Node2D" parent="." unique_id=809515402]
+z_index = 1

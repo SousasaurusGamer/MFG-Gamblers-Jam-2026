@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cpmvi8nyy2a5j"]
+
+[ext_resource type="Script" uid="uid://cxscl6sjknj0h" path="res://scripts/bosses/final_boss.gd" id="1_hhe2o"]
+[ext_resource type="PackedScene" uid="uid://deue2gwev7onp" path="res://scenes/proyectiles/enemy_projectile.tscn" id="2_8ops6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(80, 35)
+
+[node name="FinalBoss" type="CharacterBody2D" unique_id=2041552830]
+collision_layer = 4
+collision_mask = 7
+motion_mode = 1
+script = ExtResource("1_hhe2o")
+projectile_scene = ExtResource("2_8ops6")
+
+[node name="Shadow" type="Polygon2D" parent="." unique_id=1319747351]
+scale = Vector2(1.8, 1.8)
+color = Color(0, 0, 0, 0.3764706)
+antialiased = true
+polygon = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+uv = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+
+[node name="Visual" type="ColorRect" parent="." unique_id=800643800]
+offset_left = -50.0
+offset_top = -140.0
+offset_right = 50.0
+mouse_filter = 2
+color = Color(0.7254902, 0.10980392, 0.10980392, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=243138967]
+shape = SubResource("RectangleShape2D_op1xx")

@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://o2gtuill6hpa"]
+
+[ext_resource type="Script" uid="uid://btp75r63hbeto" path="res://scripts/iu/pause_menu.gd" id="1_fwndu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dhkl0"]
+bg_color = Color(0.0627451, 0.06666667, 0.08627451, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ndbw"]
+bg_color = Color(0.14117648, 0.14901961, 0.18039216, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fh7dr"]
+bg_color = Color(0.6313726, 0.38431373, 0.02745098, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j50xa"]
+bg_color = Color(0.6313726, 0.38431373, 0.02745098, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.28235295, 0.29411766, 0.33333334, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1523370796]
+process_mode = 3
+layer = 8
+script = ExtResource("1_fwndu")
+main_menu_scene_path = "uid://gr5acte1e8bx"
+
+[node name="Background" type="ColorRect" parent="." unique_id=1925837318]
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0, 0, 0, 0.7019608)
+
+[node name="Panel" type="Panel" parent="." unique_id=1316265065]
+offset_left = 390.0
+offset_top = 110.0
+offset_right = 890.0
+offset_bottom = 610.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_dhkl0")
+
+[node name="Title" type="Label" parent="Panel" unique_id=424638843]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 20.0
+offset_right = 475.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.98039216, 0.8, 0.08235294, 1)
+theme_override_font_sizes/font_size = 64
+text = "PAUSED"
+horizontal_alignment = 1
+
+[node name="Buttons" type="VBoxContainer" parent="Panel" unique_id=678604883]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 150.0
+offset_right = 450.0
+offset_bottom = 450.0
+theme_override_constants/separation = 20
+
+[node name="ResumeButton" type="Button" parent="Panel/Buttons" unique_id=1343409477]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ndbw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fh7dr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j50xa")
+text = "RESUME"
+
+[node name="RestartButton" type="Button" parent="Panel/Buttons" unique_id=659754454]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ndbw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fh7dr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j50xa")
+text = "RESTART"
+
+[node name="MainMenuButton" type="Button" parent="Panel/Buttons" unique_id=1635353533]
+custom_minimum_size = Vector2(400, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_2ndbw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_fh7dr")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j50xa")
+text = "MAIN MENU"

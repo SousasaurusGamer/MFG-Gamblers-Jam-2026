@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3 uid="uid://dmcjir01ahjg7"]
+
+[ext_resource type="Texture2D" uid="uid://myoxhynxof7x" path="res://assets/ui/upgrades/overdrive.png" id="1_etknh"]
+[ext_resource type="Script" uid="uid://dfw2sishisa73" path="res://scripts/upgrades/upgrade_data.gd.gd" id="1_iw2nf"]
+
+[resource]
+script = ExtResource("1_iw2nf")
+upgrade_id = "overdrive"
+upgrade_name = "OVERDRIVE"
+description = "+%s SECONDS"
+icon = ExtResource("1_etknh")
+common_value = 1.0
+rare_value = 2.0
+epic_value = 3.0
+legendary_value = 5.0
+metadata/_custom_type_script = "uid://dfw2sishisa73"

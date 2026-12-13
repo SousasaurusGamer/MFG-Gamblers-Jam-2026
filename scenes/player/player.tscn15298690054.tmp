@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://co221jdoay2df"]
+
+[ext_resource type="Script" uid="uid://q5pkjn000p5u" path="res://scripts/player/player.gd" id="1_8afob"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_op1xx"]
+size = Vector2(40, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kmatr"]
+size = Vector2(70, 40)
+
+[node name="Player" type="CharacterBody2D" unique_id=760522482 groups=["player"]]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_8afob")
+
+[node name="Shadow" type="Polygon2D" parent="." unique_id=531435771]
+z_index = -1
+color = Color(0, 0, 0, 0.3764706)
+antialiased = true
+polygon = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+uv = PackedVector2Array(-32, 0, -28, -6, -16, -10, 0, -12, 16, -10, 28, -6, 32, 0, 28, 6, 16, 10, 0, 12, -16, 10, -28, 6)
+
+[node name="Visual" type="ColorRect" parent="." unique_id=1883348003]
+offset_left = -25.0
+offset_top = -80.0
+offset_right = 25.0
+mouse_filter = 2
+color = Color(0.23137255, 0.50980395, 0.9647059, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1755668269]
+shape = SubResource("RectangleShape2D_op1xx")
+
+[node name="AttackArea" type="Area2D" parent="." unique_id=1607111590]
+collision_layer = 8
+collision_mask = 4
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=152809741]
+position = Vector2(55, 0)
+shape = SubResource("RectangleShape2D_kmatr")
